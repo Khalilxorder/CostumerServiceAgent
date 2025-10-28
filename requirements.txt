@@ -1,0 +1,107 @@
+# 🚀 SecureVoice AI - Backend Requirements
+# Complete Python dependencies for the Flask backend
+
+# Core Flask Framework
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.5
+Flask-CORS==4.0.0
+Flask-SocketIO==5.3.6
+Flask-Limiter==3.5.0
+Werkzeug==2.3.7
+
+# Database
+SQLAlchemy==2.0.21
+psycopg2-binary==2.9.7  # PostgreSQL (optional, for production)
+alembic==1.12.0
+
+# Background Jobs & Redis
+redis==4.6.0
+rq==1.15.1
+
+# Twilio Integration
+twilio==8.9.1
+
+# AI/ML Libraries
+openai>=1.0.0            # Updated for new API
+whisper==1.1.10
+faster-whisper==0.10.0
+torch==2.0.1
+torchaudio==2.0.2
+transformers==4.34.0
+librosa==0.10.1
+soundfile==0.12.1
+numpy==1.24.3
+scikit-learn==1.3.0
+
+# Additional AI Providers (pinned to prevent breaking changes)
+google-generativeai==0.3.2  # Google Gemini
+google-cloud-texttospeech==2.14.0  # Google TTS
+google-cloud-speech==2.21.0  # Google STT
+anthropic==0.7.8  # Anthropic Claude
+elevenlabs==0.2.27  # ElevenLabs TTS
+
+# TTS Engines
+piper-tts==1.2.0
+TTS==0.22.0              # Coqui TTS library
+edge-tts==6.1.8
+# Note: torch, torchaudio, librosa, numpy, soundfile, scipy declared above (lines 28-33, 86)
+numba>=0.57.0           # JIT compilation for librosa
+
+# Phone Number Processing
+phonenumbers==8.13.22
+
+# System Monitoring
+psutil==5.9.5
+GPUtil==1.4.0
+
+# Security & Encryption
+cryptography==41.0.4
+PyJWT==2.8.0
+passlib==1.7.4
+Flask-JWT-Extended==4.5.3
+Flask-Limiter==3.5.0
+bcrypt==4.1.1
+
+# File Processing
+pandas==2.0.3
+openpyxl==3.1.2
+
+# HTTP Requests
+requests==2.31.0
+urllib3==2.0.4
+
+# WebSocket Support
+python-socketio==5.9.0
+eventlet==0.33.3
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Audio Processing
+pyaudio==0.2.11
+wave==0.0.2
+scipy==1.11.2
+
+# Development & Testing
+pytest==7.4.2
+pytest-flask==1.2.0
+black==23.7.0
+flake8==6.0.0
+
+# Monitoring & Logging
+sentry-sdk==1.32.0
+python-json-logger==2.0.7
+prometheus-flask-exporter==0.22.4
+
+# Production Server (optional)
+gunicorn==21.2.0
+gevent==23.7.0
+
+# Optional: GPU Support for Local AI
+# torch-audio==2.0.2
+# nvidia-ml-py3==7.352.0
+
+# Optional: Advanced Audio Processing
+# noisereduce==3.0.0
+# webrtcvad==2.0.10
