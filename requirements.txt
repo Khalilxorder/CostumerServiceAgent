@@ -24,8 +24,8 @@ twilio==8.9.1
 
 # AI/ML Libraries
 openai>=1.0.0            # Updated for new API
-whisper==1.1.10
-faster-whisper==0.10.0
+openai-whisper==20240930
+faster-whisper==1.0.3
 torch==2.0.1
 torchaudio==2.0.2
 transformers==4.34.0
